@@ -1,0 +1,11 @@
+#include <cstdio>
+
+int main() {
+	int n;
+	scanf("%d", &n);
+	
+	while (n>0){
+		printf("*\n");
+		n--;
+	}
+}
